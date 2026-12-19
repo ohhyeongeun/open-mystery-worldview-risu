@@ -39,9 +39,9 @@
       "raw_lorebook_url": "https://raw.githubusercontent.com/ohhyeongeun/open-mystery-worldview-risu/main/risuai/lorebook.json",
       "issues_url": "https://github.com/ohhyeongeun/open-mystery-worldview-risu/issues",
       "pulls_url": "https://github.com/ohhyeongeun/open-mystery-worldview-risu/pulls",
-      "risurealm_url": "https://realm.risuai.net",
+      "risurealm_url": "https://realm.risuai.net/character/47d06801-71f0-4473-9dc5-4c30ad75ece0",
       "risurealm_ready": true,
-      "risurealm_sync_status": "ready_for_manual_upload"
+      "risurealm_sync_status": "synced"
     },
     "character_book": {
       "name": "Open Mystery Worldview (Creative Fiction Lorebook)",
@@ -58,8 +58,8 @@
         "github_repo": "https://github.com/ohhyeongeun/open-mystery-worldview-risu",
         "raw_lorebook_url": "https://raw.githubusercontent.com/ohhyeongeun/open-mystery-worldview-risu/main/risuai/lorebook.json",
         "issues_url": "https://github.com/ohhyeongeun/open-mystery-worldview-risu/issues",
-        "risurealm_url": "https://realm.risuai.net",
-        "risurealm_sync_status": "ready_for_manual_upload"
+        "risurealm_url": "https://realm.risuai.net/character/47d06801-71f0-4473-9dc5-4c30ad75ece0",
+        "risurealm_sync_status": "synced"
       },
       "entries": [
         {

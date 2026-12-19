@@ -41,5 +41,5 @@
 | --- | --- |
 | GitHub 저장소 | `ohhyeongeun/open-mystery-worldview-risu` |
 | 카드 버전 | `0.1.0` |
-| RisuRealm 카드 URL | *(계정 로그인 후 수동 업로드 뒤 기입)* |
-| 동기화 상태 | `ready_for_manual_upload` |
+| RisuRealm 카드 URL | [https://realm.risuai.net/character/47d06801-71f0-4473-9dc5-4c30ad75ece0](https://realm.risuai.net/character/47d06801-71f0-4473-9dc5-4c30ad75ece0) |
+| 동기화 상태 | `synced` |

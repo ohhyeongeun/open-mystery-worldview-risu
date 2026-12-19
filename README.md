@@ -49,10 +49,11 @@ pytest -v
 
 ## RisuRealm Listing & Sync / RisuRealm 연동 및 동기화
 
+- **Live RisuRealm Card:** [https://realm.risuai.net/character/47d06801-71f0-4473-9dc5-4c30ad75ece0](https://realm.risuai.net/character/47d06801-71f0-4473-9dc5-4c30ad75ece0)
 - **Target Platform:** [RisuRealm (`realm.risuai.net`)](https://realm.risuai.net)
 - **Current Version:** `0.1.0` (synced with `risuai/character_starter.json` → `data.character_version`)
 - **Direct Raw Lorebook URL:** [https://raw.githubusercontent.com/ohhyeongeun/open-mystery-worldview-risu/main/risuai/lorebook.json](https://raw.githubusercontent.com/ohhyeongeun/open-mystery-worldview-risu/main/risuai/lorebook.json)
 - **Issues / Feedback:** [https://github.com/ohhyeongeun/open-mystery-worldview-risu/issues](https://github.com/ohhyeongeun/open-mystery-worldview-risu/issues)
 - **Pull Requests:** [https://github.com/ohhyeongeun/open-mystery-worldview-risu/pulls](https://github.com/ohhyeongeun/open-mystery-worldview-risu/pulls)
 - **Upload Guide:** See [`RISUREALM_UPLOAD_GUIDE.md`](RISUREALM_UPLOAD_GUIDE.md) for Korean title, summary, recommended tags, content notice, and SemVer version-bump workflow.
-- **Listing Status:** `ready_for_manual_upload` — update this link once uploaded under your RisuRealm account.
+- **Listing Status:** `synced` (live on RisuRealm: [https://realm.risuai.net/character/47d06801-71f0-4473-9dc5-4c30ad75ece0](https://realm.risuai.net/character/47d06801-71f0-4473-9dc5-4c30ad75ece0))
