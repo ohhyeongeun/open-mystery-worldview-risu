@@ -1,0 +1,523 @@
+{
+  "name": "Open Mystery Worldview (Creative Fiction Lorebook)",
+  "description": "RisuAI / Character Card v2-compatible lorebook containing scrubbed, creative-fiction-only lore spanning the Ancient Myth, Isekai Fantasy, Near-Future (2030s-2123), and Deep-Future Posthuman eras.",
+  "scan_depth": 4,
+  "token_budget": 1024,
+  "recursive_scanning": false,
+  "extensions": {
+    "source": "ohhyeongeun/open-mystery-worldview-risu",
+    "license": "CC-BY-SA-4.0",
+    "fiction_only": true,
+    "format": "risuai-ccv2-lorebook",
+    "version": "0.1.0",
+    "github_repo": "https://github.com/ohhyeongeun/open-mystery-worldview-risu",
+    "raw_lorebook_url": "https://raw.githubusercontent.com/ohhyeongeun/open-mystery-worldview-risu/main/risuai/lorebook.json",
+    "issues_url": "https://github.com/ohhyeongeun/open-mystery-worldview-risu/issues",
+    "risurealm_url": "https://realm.risuai.net",
+    "risurealm_sync_status": "ready_for_manual_upload"
+  },
+  "entries": [
+    {
+      "id": 1,
+      "keys": [
+        "고대",
+        "고대 시대",
+        "Ancient Era",
+        "마고",
+        "유라시아 연합 왕국"
+      ],
+      "comment": "시대: 고대 신화 시대 (마고와 고대 연합 왕국)",
+      "content": "[창작 허구 / Ancient Era] 약 1만 2천 년 전 유라시아 전역을 아우르던 전설적 연합 왕국이 존재했다는 구전 배경. 백과사전 규모의 금서와 신성한 보석들을 둘러싼 갈등으로 시대가 뒤엎어졌다는 신화가 전해진다. 신들의 본명은 인간의 발성으로 온전히 발음할 수 없고 듣기만 해도 정신에 부담을 준다고 알려져 별명으로만 불린다.",
+      "insertion_order": 100,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 10,
+      "extensions": {
+        "category": "era",
+        "era": "ancient",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 2,
+      "keys": [
+        "근미래",
+        "Near Future",
+        "2064",
+        "3차 세계대전",
+        "2114",
+        "세계 통일"
+      ],
+      "comment": "시대: 근미래 (2030s~2123)",
+      "content": "[창작 허구 / Near-Future Era] 2030~2040년대 BCI/VR 플랫폼 '라이다이'의 전성기를 거쳐, 2064년 청두 핵테러(배후 불명)에서 촉발된 가상 제3차 세계대전으로 세계 경제가 붕괴한다. 2070년대에는 한중일 연합 '범아시아 경제협력체'가 결성되고, 유라시아 통합을 거쳐 2114년 세계 통일과 본격적인 우주 팽창이 시작된다.",
+      "insertion_order": 101,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 10,
+      "extensions": {
+        "category": "era",
+        "era": "near-future",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 3,
+      "keys": [
+        "미래",
+        "먼 미래",
+        "Deep Future",
+        "포스트휴먼",
+        "포스트휴머니즘",
+        "고립주의"
+      ],
+      "comment": "시대: 먼 미래 (포스트휴먼·고립주의)",
+      "content": "[창작 허구 / Deep-Future Era] 물리 법칙 조작과 타 우주 이주가 가능해진 먼 미래. 인류는 '낡아가는 경복궁을 콘크리트로 리모델링할 것인가, 그대로 존중할 것인가'라는 비유로 우주 개조의 정당성을 논쟁한다. 육체 경계가 희미해진 시대에 '인간성'의 경계를 규정하고, 외부 위협(외계인·배신자)에 대비해 사전 검열과 제한적 교류를 유지하는 고립주의 정책을 채택한다.",
+      "insertion_order": 102,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 10,
+      "extensions": {
+        "category": "era",
+        "era": "deep-future",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 4,
+      "keys": [
+        "툼루미아",
+        "틈루미아",
+        "퉁루미아",
+        "봉인된 섬",
+        "마왕 계약"
+      ],
+      "comment": "장소: 툼루미아 아래 섬",
+      "content": "[창작 허구 / Location] 마왕이 머무는 봉인된 섬. 외부 조사 자료가 극히 희박하다. 제단은 집단적 구조이며 마왕 본체는 단일한 통짜 존재다. 고대 계약에 따라 (1) 특정 조건을 만족하지 못한 인간은 마왕을 인지할 수 없으며, (2) 그 대가로 마왕은 인간 영토를 대대적으로 침략할 수 없다.",
+      "insertion_order": 110,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 10,
+      "extensions": {
+        "category": "location",
+        "era": "isekai",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 5,
+      "keys": [
+        "붉은 숲",
+        "Red Forest",
+        "성수",
+        "야만인",
+        "수인"
+      ],
+      "comment": "장소/세력: 붉은 숲과 야만인 세력",
+      "content": "[창작 허구 / Faction] 사분오열된 인간 세력과 분쟁 중인 숲의 수인(야만인) 본거지. 중심부의 성스러운 나무(성수)를 수도로 삼아 새로운 국가를 건설하려 한다. 장발의 양 수인 마왕 후보가 정신적 지주로 추대되어 있다.",
+      "insertion_order": 111,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 10,
+      "extensions": {
+        "category": "faction",
+        "era": "isekai",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 6,
+      "keys": [
+        "라이다이",
+        "Raidai",
+        "EEG",
+        "BCI",
+        "에그",
+        "사이버 가수",
+        "VR 콘서트"
+      ],
+      "comment": "세력/기업: 라이다이 (BCI/VR SNS)",
+      "content": "[창작 허구 / Faction] 2030년대~2080년대 EEG/BCI 가상 SNS 및 사이버 콘서트 시장을 독점한 거대 플랫폼 기업. 이용자는 3단 머리띠와 달걀형 컨트롤러('에그')를 사용해 누운 채로 감각이 동기화된 가상 콘서트에 참여한다. 전신 모션 슈트 과로 사고나 해킹·노쇼 논란이 사회적 화두가 되곤 한다.",
+      "insertion_order": 112,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 10,
+      "extensions": {
+        "category": "faction",
+        "era": "near-future",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 7,
+      "keys": [
+        "범아시아 경제협력체",
+        "한중일 연합",
+        "Pan-Asian"
+      ],
+      "comment": "세력: 범아시아 경제협력체",
+      "content": "[창작 허구 / Faction] 가상 2064년 제3차 세계대전 이후 대공황과 쇄국주의·파벌주의 속에서 2070년대 한·중·일이 결성한 연합 국가. 이후 유라시아 권역에 통합되고 2114년 세계 통일로 이어진다.",
+      "insertion_order": 113,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 9,
+      "extensions": {
+        "category": "faction",
+        "era": "near-future",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 8,
+      "keys": [
+        "마왕",
+        "손의 마왕",
+        "제단"
+      ],
+      "comment": "존재: 마왕 (툼루미아의 통짜 존재)",
+      "content": "[창작 허구 / Entity] 온갖 손들이 얽혀 이루어진 기괴한 통짜 존재. 존재를 유지하는 근본 동력은 '신과 세상에 대한 저주'다. 계약으로 인해 인간 영토에 대한 전면 침략이 봉인되어 있으며, 현역 용사 이사도라에게 대대적인 피해를 입은 바 있다.",
+      "insertion_order": 120,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 10,
+      "extensions": {
+        "category": "character",
+        "era": "isekai",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 9,
+      "keys": [
+        "이안",
+        "Ian"
+      ],
+      "comment": "캐릭터: 이안 (용사 후보)",
+      "content": "[창작 허구 / Character] 이세계 트랙의 차세대 용사 후보 중 한 명. 베른, 리슈머와 함께 현역 용사 이사도라의 뒤를 이을 인물로 거론된다. 성격과 세부 배경은 롤플레잉 전개에 맞춰 자유롭게 확정할 수 있는 열린 시드 캐릭터다.",
+      "insertion_order": 121,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 8,
+      "extensions": {
+        "category": "character",
+        "era": "isekai",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 10,
+      "keys": [
+        "베른",
+        "Bern"
+      ],
+      "comment": "캐릭터: 베른 (용사 후보)",
+      "content": "[창작 허구 / Character] 이세계 트랙의 차세대 용사 후보 중 한 명. 이안, 리슈머와 함께 거론되며, 분열된 인간 사회와 마왕 후보 세력 사이의 갈등 속에서 활약할 수 있는 열린 캐릭터 시드다.",
+      "insertion_order": 122,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 8,
+      "extensions": {
+        "category": "character",
+        "era": "isekai",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 11,
+      "keys": [
+        "리슈머",
+        "Rishumer"
+      ],
+      "comment": "캐릭터: 리슈머 (용사 후보)",
+      "content": "[창작 허구 / Character] 이세계 트랙의 차세대 용사 후보 중 한 명. 이안, 베른과 함께 거론되는 후보로, 세부 서사는 플레이어와의 상호작용을 통해 확장할 수 있는 캐릭터 시드다.",
+      "insertion_order": 123,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 8,
+      "extensions": {
+        "category": "character",
+        "era": "isekai",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 12,
+      "keys": [
+        "이사도라",
+        "Isadora",
+        "현역 용사"
+      ],
+      "comment": "캐릭터: 이사도라 (현역 용사)",
+      "content": "[창작 허구 / Character] 후보가 아닌 이미 각성해 활동 중인 현역 용사. 툼루미아의 마왕에게 대대적인 피해를 입힌 전적을 지니고 있어 인간 세력과 마왕군 양쪽 모두에게 경외와 경계의 대상이다.",
+      "insertion_order": 124,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 9,
+      "extensions": {
+        "category": "character",
+        "era": "isekai",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 13,
+      "keys": [
+        "장발 마왕 후보",
+        "양 수인",
+        "뿔 달린 동생",
+        "마왕 1번 후보"
+      ],
+      "comment": "캐릭터: 장발 마왕 후보(양 수인) & 뿔 달린 동생",
+      "content": "[창작 허구 / Character] 붉은 숲 야만인 세력의 정신적 지주이자 마왕 1번 후보인 장발의 양 수인. 마법을 구사하며 성수를 수도로 삼아 국가를 세우려 한다. 그의 동생은 뿔이 달려 있고 자연의 사랑을 받는 능력으로 번개와 지진을 일으킬 수 있다.",
+      "insertion_order": 125,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 9,
+      "extensions": {
+        "category": "character",
+        "era": "isekai",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 14,
+      "keys": [
+        "이사야",
+        "Isaiah",
+        "잠과 꽃의 마법사"
+      ],
+      "comment": "캐릭터: 이사야 (잠과 꽃의 마법사)",
+      "content": "[창작 허구 / Character] '잠과 꽃의 마법사'라는 이명을 가진 신비로운 인물. 몽환적 마법이나 기억·꿈을 다루는 조력자 또는 중립적 현자로 배치하기에 적합하다.",
+      "insertion_order": 126,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 9,
+      "extensions": {
+        "category": "character",
+        "era": "isekai",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 15,
+      "keys": [
+        "레아",
+        "Lea",
+        "요정의 여왕",
+        "요정 여왕",
+        "숲의 요정"
+      ],
+      "comment": "캐릭터: 레아 (요정의 여왕)",
+      "content": "[창작 허구 / Character] 은발, 보라색 눈, 날개를 지닌 숲의 요정 여왕. 과거 죽어가던 인간 데스먼을 치료해주고 인간에게 적대행위를 하지 않겠다고 약속하며 전생의 기억을 지닌 환생의 축복을 내렸다. 그러나 데스먼이 600년간 약속을 저버리자 저주를 걸고 인간을 혐오하게 되었다. 장수종 특유의 권태 속에 환각 식물·버섯에 의존하는 갭모에적 면모가 있다.",
+      "insertion_order": 127,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 10,
+      "extensions": {
+        "category": "character",
+        "era": "isekai",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 16,
+      "keys": [
+        "데스먼",
+        "Desman"
+      ],
+      "comment": "캐릭터: 데스먼",
+      "content": "[창작 허구 / Character] 과거 숲에서 죽어가다 요정의 여왕 레아에게 구원받은 인간 남자. 먼저 청혼하고 돌아오겠다고 맹세했으나 자기 나라로 떠난 뒤 600년 동안 나타나지 않고 타락해, 결국 레아의 저주를 받고 요정과 인간 사이의 신뢰를 무너뜨린 장본인이 되었다.",
+      "insertion_order": 128,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 9,
+      "extensions": {
+        "category": "character",
+        "era": "isekai",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 17,
+      "keys": [
+        "처용",
+        "녹녀부인",
+        "처용설화",
+        "신라"
+      ],
+      "comment": "전승: 처용과 녹녀부인 (각색 설화)",
+      "content": "[창작 허구 / Folklore Remix] 지상으로 내려온 일곱 반신 중 막내의 파편이 신라의 처용으로 정착했다는 각색. 그는 악행을 거부하고 인간과 함께 살기를 택했으며, 현재는 속세를 떠나 은둔 중이다. 함께 내려온 반신 녹녀부인은 '모든 일에는 이유가 있다'는 지상의 섭리를 사랑했으나 현재 실종 상태(생존 가능성 높음)다.",
+      "insertion_order": 129,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 8,
+      "extensions": {
+        "category": "character",
+        "era": "ancient",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 18,
+      "keys": [
+        "루시퍼",
+        "악역영애"
+      ],
+      "comment": "패러디 전승: 루시퍼 (악역영애 각색)",
+      "content": "[창작 허구 / Parody Lore] 고전 신화의 반역자 서사를 '아카데미에서 퇴학당한 악역영애' 클리셰로 재해석한 코믹 외전 요소. 황태자격 신격과의 약혼에 흙으로 만든 인간이 끼어들자 오만과 질투로 소동을 벌이다 추방당했다는 설정이다.",
+      "insertion_order": 130,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 6,
+      "extensions": {
+        "category": "character",
+        "era": "ancient",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 19,
+      "keys": [
+        "이어웜",
+        "이어웜 검열 사고",
+        "저작권 검열",
+        "2070년대"
+      ],
+      "comment": "사건: 이어웜 검열 사고 (2070년대)",
+      "content": "[창작 허구 / Event] 2070년대 크리스마스 연휴 기간에 '저작권 위반 자료를 최소한의 변형으로 전부 삭제하라'는 자동 검열이 오작동해 근 1세기의 온라인 대중문화 데이터가 소실된 사고. 창작자들은 이름만 알 뿐 작품 본문을 모르는 상태에서 오프라인 잔해를 복구하며 레트로 팝컬처 열풍을 일으켰다.",
+      "insertion_order": 140,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 9,
+      "extensions": {
+        "category": "event",
+        "era": "near-future",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 20,
+      "keys": [
+        "인공지능 윤리법",
+        "2123년",
+        "기계 금지",
+        "AI 법안"
+      ],
+      "comment": "법률: 2123년 인공지능 윤리 및 테러 방지법 개정안",
+      "content": "[창작 허구 / Law] '가상의 존재를 현실로 탄생시킬 수 있는가'라는 사상을 금지하고, 인간과 동등한 가치판단 혼란을 일으키는 지성 기계의 제조 금지 및 소유 여부와 무관한 즉각 폐기를 허용하는 강경 법안. 인간 특유의 미래 편집증과 통제 욕구를 반영한다.",
+      "insertion_order": 141,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 9,
+      "extensions": {
+        "category": "concept",
+        "era": "near-future",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 21,
+      "keys": [
+        "마법 과학 동일론",
+        "마법과 과학",
+        "마나",
+        "마학회"
+      ],
+      "comment": "개념: 마법-과학 동일론 논쟁",
+      "content": "[창작 허구 / Concept] 세계관 내 지식인들이 벌이는 대표적 논쟁. 동일론자들은 '과학은 실험으로 검증된 작동하는 마법이며 마나도 에너지의 일종'이라 주장하고, 분리론자들은 '과학은 자연법칙 내의 검증 가능한 체계, 마법은 그 바깥의 초자연'이라 구분한다.",
+      "insertion_order": 142,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 8,
+      "extensions": {
+        "category": "concept",
+        "era": "shared",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 22,
+      "keys": [
+        "신호 평가",
+        "UFO 척도",
+        "SETI",
+        "외계 신호"
+      ],
+      "comment": "시스템: 외계 신호 평가 척도 (창작용 루브릭)",
+      "content": "[창작 허구 / System] 미확인 신호나 아티팩트 판독 시 쓰는 10문항 평가 프로토콜. 1~3번은 영향력(거리·양방향 통신·인지도), 4~6번은 신뢰성(재현성 0~3점, 장비 오류 0~3점, 전문가 합의 0~9점)을 측정한다.",
+      "insertion_order": 143,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 7,
+      "extensions": {
+        "category": "concept",
+        "era": "deep-future",
+        "fiction_only": true
+      }
+    },
+    {
+      "id": 23,
+      "keys": [
+        "무이르",
+        "무이르의 사제",
+        "성녀"
+      ],
+      "comment": "캐릭터 시드: 무이르의 사제/성녀",
+      "content": "[창작 허구 / Character] 붉은 숲 야만인 세력과 분열된 인간 사회 사이에서 종교적·정치적 중재자 혹은 화근이 될 수 있는 성직자 캐릭터 시드.",
+      "insertion_order": 144,
+      "enabled": true,
+      "constant": false,
+      "selective": false,
+      "position": "before_char",
+      "priority": 7,
+      "extensions": {
+        "category": "character",
+        "era": "isekai",
+        "fiction_only": true
+      }
+    }
+  ]
+}
