@@ -1,3 +1,5 @@
+[한국어](README.md) | [English](README.en.md) | [简体中文](README.zh.md)
+
 # Open Mystery Worldview — RisuAI Edition
 
 > **창작 허구 안내 / Creative Fiction Notice:** 이 저장소의 모든 세계관 설정, 인물, 사건, 연대기, 세력 및 로어북 항목은 **인터랙티브 롤플레잉(RisuAI)과 공동 창작을 위한 순수 허구(Creative Fiction)**입니다. 실제 역사적·과학적·의학적 사실이나 실존 인물·단체와 무관하며, 원본 Notion 아카이브에 섞여 있던 원시 채팅 로그·타임스탬프·개인적 잡담·비공개 발언은 모두 제거되었습니다.
@@ -49,11 +51,10 @@ pytest -v
 
 ## RisuRealm Listing & Sync / RisuRealm 연동 및 동기화
 
-- **Live RisuRealm Card:** [https://realm.risuai.net/character/47d06801-71f0-4473-9dc5-4c30ad75ece0](https://realm.risuai.net/character/47d06801-71f0-4473-9dc5-4c30ad75ece0)
 - **Target Platform:** [RisuRealm (`realm.risuai.net`)](https://realm.risuai.net)
 - **Current Version:** `0.1.0` (synced with `risuai/character_starter.json` → `data.character_version`)
 - **Direct Raw Lorebook URL:** [https://raw.githubusercontent.com/ohhyeongeun/open-mystery-worldview-risu/main/risuai/lorebook.json](https://raw.githubusercontent.com/ohhyeongeun/open-mystery-worldview-risu/main/risuai/lorebook.json)
 - **Issues / Feedback:** [https://github.com/ohhyeongeun/open-mystery-worldview-risu/issues](https://github.com/ohhyeongeun/open-mystery-worldview-risu/issues)
 - **Pull Requests:** [https://github.com/ohhyeongeun/open-mystery-worldview-risu/pulls](https://github.com/ohhyeongeun/open-mystery-worldview-risu/pulls)
 - **Upload Guide:** See [`RISUREALM_UPLOAD_GUIDE.md`](RISUREALM_UPLOAD_GUIDE.md) for Korean title, summary, recommended tags, content notice, and SemVer version-bump workflow.
-- **Listing Status:** `synced` (live on RisuRealm: [https://realm.risuai.net/character/47d06801-71f0-4473-9dc5-4c30ad75ece0](https://realm.risuai.net/character/47d06801-71f0-4473-9dc5-4c30ad75ece0))
+- **Listing Status:** `ready_for_manual_upload` — update this link once uploaded under your RisuRealm account.
